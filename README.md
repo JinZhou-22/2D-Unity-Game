@@ -133,5 +133,5 @@ This project was created for **CPT306 — 2D Game Development** at **Xi'an Jiaot
 
 ## Author
 
-**Jin Zhou** — 2251739  
+**Jin Zhou** 
 GitHub: [@JinZhou-22](https://github.com/JinZhou-22)
