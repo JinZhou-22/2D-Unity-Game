@@ -4,7 +4,7 @@ A 2D top-down survival shooter built with Unity for **CPT306 — 2D Game Develop
 
 | | |
 |---|---|
-| **Author** | Jin Zhou (2251739) |
+| **Author** | Jin Zhou |
 | **Engine** | Unity 2022.3.62f3 |
 | **Platform** | PC (Standalone) |
 | **Language** | C# |
