@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Enemy
+  - DestructibleWall
+  - IndestructibleWall
+  - EnemyBullet
+  - BreakableWall
+  - UnbreakableWall
+  - Wall
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Player
+  - UnbreakableWall
+  - 
+  - BreakableWall
+  - EnemyBullet
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Props
+    uniqueID: 996518229
+    locked: 0
+  - name: Floor
+    uniqueID: 426791309
+    locked: 0
+  - name: Wall
+    uniqueID: 2562561643
+    locked: 0
+  - name: Character
+    uniqueID: 2798803001
+    locked: 0
+  - name: UI
+    uniqueID: 467092607
+    locked: 0
